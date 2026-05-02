@@ -1,21 +1,19 @@
 package br.com.rpires.service;
+import contract.Contrato;
 
 import br.com.rpires.dao.IContratoDao;
 
-/**
- * @author rodrigo.pires
- */
 public class ContratoService implements IContratoService {
 
-    private IContratoDao contratoDao;
+    private IContratoDao dao;
 
     public ContratoService(IContratoDao dao) {
-        this.contratoDao = dao;
+        this.dao = dao;
     }
 
     @Override
     public String salvar() {
-        contratoDao.salvar();
+        dao.salvar();
         return "Sucesso";
     }
 }

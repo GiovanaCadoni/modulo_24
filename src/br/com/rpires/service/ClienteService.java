@@ -4,9 +4,7 @@ import br.com.rpires.dao.ClienteDao;
 import br.com.rpires.dao.ClienteDaoMock;
 import br.com.rpires.dao.IClienteDao;
 
-/**
- * @author rodrigo.pires
- */
+
 public class ClienteService {
 
     private IClienteDao clienteDao;

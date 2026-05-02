@@ -1,15 +1,9 @@
 package br.com.rpires.dao;
+import contract.Contrato;
 
-/**
- * @author rodrigo.pires
- */
 public interface IContratoDao {
-
-    void salvar(Contrato contrato);
-
-    Contrato buscar(Long id);
-
-    void atualizar(Contrato contrato);
-
-    void excluir(Long id);
+    void salvar();
+    void buscar();
+    void atualizar();
+    void excluir();
 }
